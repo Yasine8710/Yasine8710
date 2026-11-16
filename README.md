@@ -20,9 +20,8 @@
   <img src="https://github-readme-stats-fast.vercel.app/api?username=Yasine8710&show_icons=true&hide=issues,prs&hide_border=true&theme=transparent&include_all_commits=true" alt="Total stars and commits" />
 </p>
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/7c8cff/Yasine8710" alt="Contribution activity graph" width="95%" />
-</p>
+
+
 
 ## Stack
 
