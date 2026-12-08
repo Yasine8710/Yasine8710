@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="40" viewBox="0 0 140 40" role="img"><title>LINKEDIN</title>
+<polygon points="8,4 136,4 136,8 140,8 140,36 136,36 136,40 8,40 8,36 4,36 4,8 8,8" fill="#000" opacity=".55"/>
+<polygon points="4,0 132,0 132,4 136,4 136,32 132,32 132,36 4,36 4,32 0,32 0,4 4,4" fill="#0A66C2" stroke="#F2DDB4" stroke-width="2"/>
+<rect x="13" y="9" width="18" height="18" fill="#fff"/><text x="15.5" y="23" fill="#0A66C2" font-family="Arial,sans-serif" font-size="13" font-weight="700">in</text>
+<text x="40" y="23" fill="#FFFFFF" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="12" font-weight="700" letter-spacing="2">LINKEDIN</text></svg>
