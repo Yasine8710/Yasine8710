@@ -32,4 +32,4 @@ Ask how to do something on Windows. Pointly points at the right buttons on your 
 
 <img src="./assets/status.svg" alt="GitHub stats as an RPG player card: time played, public repos, stars, commits in the past year, followers and top languages" width="100%">
 
-<sub>Stats card made by <a href="scripts/stats.py">scripts/stats.py</a>. Layout inspired by <a href="https://github.com/JlassiRafet">@JlassiRafet</a>'s profile.</sub>
+<sub>Stats card made by <a href="scripts/stats.py">scripts/stats.py</a>.</sub>
