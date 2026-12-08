@@ -28,8 +28,6 @@ Ask how to do something on Windows. Pointly points at the right buttons on your 
 
 <img src="https://skillicons.dev/icons?i=rust,tauri,ts,react,nextjs,electron,py,cpp,qt,flutter,dart,supabase,blender,windows&perline=7" alt="Rust, Tauri, TypeScript, React, Next.js, Electron, Python, C++, Qt, Flutter, Dart, Supabase, Blender, Windows">
 
-## Player stats
+## Daily quest streak
 
-<img src="./assets/status.svg" alt="GitHub stats as an RPG player card: time played, public repos, stars, commits in the past year, followers and top languages" width="100%">
-
-<sub>Stats card made by <a href="scripts/stats.py">scripts/stats.py</a>.</sub>
+<img src="https://streak-stats.demolab.com?user=Yasine8710&background=14110F&border=3A322A&stroke=3A322A&ring=5BE36B&fire=E5704F&currStreakNum=F2DDB4&sideNums=F2DDB4&currStreakLabel=5BE36B&sideLabels=8C7F6E&dates=8C7F6E" alt="GitHub contribution streak: total contributions, current streak and longest streak" width="100%">
