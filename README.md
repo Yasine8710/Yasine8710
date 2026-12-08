@@ -18,8 +18,6 @@ A Windows AI companion with Pebble, the pearl mascot. Highlight anything on scre
 
 An AI companion bar that orbits your Windows desktop: chat, voice and search, one hotkey away. Public builds are out, and the next version is being rewritten in Rust.
 
-<a href="https://orbit-sandy-two-36.vercel.app"><img src="./assets/btn-orbit.svg" alt="Visit Orbit" height="40"></a>
-
 ### 👉 Pointly *(in development)*
 
 Ask how to do something on Windows. Pointly points at the right buttons on your screen, step by step, or does it for you. Free and open source (MIT), written in Rust with Tauri. Coming soon.
