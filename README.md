@@ -1,31 +1,52 @@
 <img src="./assets/banner.png" alt="Pixel art: a young coder with a glowing terminal sword crosses a green commit-graph bridge toward a paper dragon covered in TODO notes. Boss: the backlog." width="100%">
 
-# Yassine Aloui
+<h1 align="center">Hi, I'm Yassine</h1>
 
-I build **desktop apps and AI companions for Windows**: small, fast tools that sit next to your work instead of in another browser tab. Select text, press one key, get help. The backlog is the boss fight, and I show up every day with a terminal and a test suite.
+<p align="center">
+  I make small, fast AI tools for Windows that live next to your work, not in another browser tab.<br>
+  Member of <b>AI Lounge</b>.
+</p>
 
-<a href="https://www.linkedin.com/in/yessine-aloui-3a547629a/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="40"></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/yessine-aloui-3a547629a/"><img src="https://img.shields.io/badge/LinkedIn-Yassine%20Aloui-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=14110F" alt="LinkedIn: Yassine Aloui"></a>
+  <img src="https://img.shields.io/badge/AI%20Lounge-member-5BE36B?style=for-the-badge&labelColor=14110F" alt="AI Lounge member">
+</p>
 
-## Quest log
+---
 
-### 🐚 Teko
+## 🪐 Orbit
 
-A Windows AI companion with Pebble, the pearl mascot. Highlight anything on screen, press one key, and ask. Teko can explain, rewrite, answer by voice, and even show you how to do things step by step. *Private beta.*
+An AI helper at your cursor for Windows, built in Rust. Chat, voice and search, one hotkey away.
 
-<a href="https://teko-site-theta.vercel.app"><img src="./assets/btn-teko.svg" alt="Visit Teko" height="40"></a>
+<p>
+  <a href="https://github.com/Yasine8710/orbit/releases"><img src="https://orbit-sandy-two-36.vercel.app/api/downloads?label=Downloads&labelColor=14110F&color=5BE36B&style=for-the-badge" alt="Orbit downloads (live)"></a>
+  <a href="https://github.com/Yasine8710/orbit/stargazers"><img src="https://img.shields.io/github/stars/Yasine8710/orbit?label=Stars&labelColor=14110F&color=F2DDB4&style=for-the-badge&logo=github" alt="Orbit stars (live)"></a>
+  <a href="https://github.com/Yasine8710/orbit/releases/latest"><img src="https://img.shields.io/github/v/release/Yasine8710/orbit?label=Latest&labelColor=14110F&color=8C7F6E&style=for-the-badge" alt="Orbit latest release"></a>
+</p>
 
-### 🪐 Orbit
+[Repo](https://github.com/Yasine8710/orbit) · [Website](https://orbit-sandy-two-36.vercel.app)
 
-An AI companion bar that orbits your Windows desktop: chat, voice and search, one hotkey away. Public builds are out, and the next version is being rewritten in Rust.
+## 🐚 Teko
 
-### 👉 Pointly *(in development)*
+A Windows AI companion with Pebble, the pearl mascot. Select anything on screen, press one key, and ask. Teko explains, rewrites, answers by voice and shows you how to do things step by step.
 
-Ask how to do something on Windows. Pointly points at the right buttons on your screen, step by step, or does it for you. Free and open source (MIT), written in Rust with Tauri. Coming soon.
+<p>
+  <a href="https://github.com/Yasine8710/teko/stargazers"><img src="https://img.shields.io/github/stars/Yasine8710/teko?label=Stars&labelColor=14110F&color=F2DDB4&style=for-the-badge&logo=github" alt="Teko stars (live)"></a>
+  <a href="https://github.com/Yasine8710/teko/releases/latest"><img src="https://img.shields.io/github/v/release/Yasine8710/teko?label=Latest&labelColor=14110F&color=8C7F6E&style=for-the-badge" alt="Teko latest release"></a>
+</p>
 
-## Inventory
+[Repo](https://github.com/Yasine8710/teko) · [Website](https://teko-site-theta.vercel.app)
+
+---
+
+## Tools
 
 <img src="https://skillicons.dev/icons?i=rust,tauri,ts,react,nextjs,electron,py,cpp,qt,flutter,dart,supabase,blender,windows&perline=7" alt="Rust, Tauri, TypeScript, React, Next.js, Electron, Python, C++, Qt, Flutter, Dart, Supabase, Blender, Windows">
 
-## Daily quest streak
+## Streak
 
-<img src="https://streak-stats.demolab.com?user=Yasine8710&background=14110F&border=3A322A&stroke=3A322A&ring=5BE36B&fire=E5704F&currStreakNum=F2DDB4&sideNums=F2DDB4&currStreakLabel=5BE36B&sideLabels=8C7F6E&dates=8C7F6E" alt="GitHub contribution streak: total contributions, current streak and longest streak" width="100%">
+<img src="https://streak-stats.demolab.com?user=Yasine8710&background=14110F&border=3A322A&stroke=3A322A&ring=5BE36B&fire=E5704F&currStreakNum=F2DDB4&sideNums=F2DDB4&currStreakLabel=5BE36B&sideLabels=8C7F6E&dates=8C7F6E" alt="GitHub contribution streak" width="100%">
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/yessine-aloui-3a547629a/"><img src="./assets/btn-linkedin.svg" alt="Connect on LinkedIn" height="40"></a>
+</p>
