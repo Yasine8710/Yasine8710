@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="200" viewBox="0 0 880 200" role="img"><title>Yassine Aloui. Windows app developer. I build small, fast AI tools that sit next to your work, not in another browser tab. Member of AI Lounge.</title>
+<style>.m{font-family:Consolas,'Courier New',monospace}.c{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}</style>
+<polygon points="14,30 872,30 872,36 878,36 878,188 872,188 872,194 14,194 14,188 8,188 8,36 14,36" fill="#000" opacity=".5"/>
+<polygon points="8,24 866,24 866,30 872,30 872,182 866,182 866,188 8,188 8,182 2,182 2,30 8,30" fill="#14110F" stroke="#F2DDB4" stroke-width="3"/>
+<polygon points="14,32 860,32 860,36 864,36 864,176 860,176 860,180 14,180 14,176 10,176 10,36 14,36" fill="none" stroke="#3A322A" stroke-width="2"/>
+<polygon points="30,6 214,6 214,10 218,10 218,38 214,38 214,42 30,42 30,38 26,38 26,10 30,10" fill="#E5704F" stroke="#F2DDB4" stroke-width="3"/>
+<text x="122" y="31" text-anchor="middle" class="m" font-size="17" font-weight="700" fill="#14110F" letter-spacing="3">YASSINE</text>
+<text x="40" y="84" class="m" font-size="19" fill="#F2DDB4">Windows app developer. I build small, fast AI tools</text>
+<text x="40" y="114" class="m" font-size="19" fill="#F2DDB4">that sit next to your work, not in another browser tab.</text>
+<rect x="40" y="138" width="10" height="10" fill="#5BE36B"/>
+<text x="60" y="148" class="m" font-size="17" fill="#5BE36B" letter-spacing="1">Member of AI Lounge</text>
+<polygon class="c" points="836,150 852,150 844,160" fill="#F2DDB4"/>
+</svg>

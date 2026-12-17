@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="210" viewBox="0 0 420 210" role="img"><title>ORBIT: An AI helper at your cursor. Chat, voice and search, one hotkey away.</title>
+<style>.m{font-family:Consolas,'Courier New',monospace}</style>
+<polygon points="14,10 414,10 414,16 420,16 420,204 414,204 414,210 14,210 14,204 8,204 8,16 14,16" fill="#000" opacity=".5"/>
+<polygon points="8,2 406,2 406,8 412,8 412,196 406,196 406,202 8,202 8,196 2,196 2,8 8,8" fill="#14110F" stroke="#3A322A" stroke-width="3"/>
+<rect x="5" y="5" width="404" height="6" fill="#5BE36B"/>
+<g transform="translate(26,30)"><rect x="16" y="4" width="24" height="4" fill="#5BE36B"/><rect x="10" y="8" width="36" height="4" fill="#5BE36B"/><rect x="6" y="12" width="44" height="32" fill="#5BE36B"/><rect x="10" y="44" width="36" height="4" fill="#5BE36B"/><rect x="16" y="48" width="24" height="4" fill="#5BE36B"/><rect x="14" y="16" width="8" height="8" fill="#8BF096"/><rect x="0" y="26" width="56" height="4" fill="#F2DDB4"/><rect x="56" y="22" width="4" height="4" fill="#F2DDB4"/><rect x="-4" y="30" width="4" height="4" fill="#F2DDB4"/></g>
+<text x="100" y="62" class="m" font-size="28" font-weight="700" fill="#F2DDB4" letter-spacing="4">ORBIT</text>
+<text x="101" y="84" class="m" font-size="12" fill="#5BE36B" letter-spacing="2">RUST · WINDOWS · OPEN SOURCE</text>
+<text x="26" y="132" class="m" font-size="15" fill="#D8C7A4">An AI helper at your cursor.</text>
+<text x="26" y="154" class="m" font-size="15" fill="#D8C7A4">Chat, voice and search, one hotkey away.</text>
+<text x="26" y="184" class="m" font-size="13" font-weight="700" fill="#E5704F" letter-spacing="2">&gt; OPEN REPO</text>
+</svg>
